@@ -1,0 +1,45 @@
+name: doonates_mobile
+description: Doonates mobile app for food donation recipients
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Design
+  cupertino_icons: ^1.0.2
+  google_fonts: ^6.1.0
+
+  # Utilities
+  intl: ^0.18.1
+
+  # State Management
+  provider: ^6.1.1
+
+  # HTTP & API
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Add assets if needed
+  # assets:
+  #   - images/
+  #   - icons/
+
+  # Add fonts if needed
+  # fonts:
+  #   - family: DMSans
+  #     fonts:
+  #       - asset: fonts/DMSans-Regular.ttf
+  #       - asset: fonts/DMSans-Bold.ttf
+  #         weight: 700
